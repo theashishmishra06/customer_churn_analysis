@@ -1,0 +1,35 @@
+# Add this as the first code cell in customer_churn_analysis.ipynb
+
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+from sklearn.compose import ColumnTransformer
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import (
+    classification_report,
+    confusion_matrix,
+    f1_score,
+    precision_score,
+    recall_score,
+    roc_auc_score,
+    RocCurveDisplay,
+)
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+
+RANDOM_STATE = 42
+
+DATA_PATH = Path("/content/WA_Fn-UseC_-Telco-Customer-Churn.csv")
+if not DATA_PATH.exists():
+    raise FileNotFoundError(
+        "Upload WA_Fn-UseC_-Telco-Customer-Churn.csv to the Colab session first."
+    )
+
+print("Using dataset:", DATA_PATH)
