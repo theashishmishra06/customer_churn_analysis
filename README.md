@@ -150,6 +150,12 @@ The comparison between Logistic Regression and Random Forest highlights the impo
 
 The predictions can support customer retention analysis, but actual retention improvements require business validation.
 
+## Future Scope
+
+- Experiment with gradient boosting algorithms such as XGBoost and LightGBM to further improve recall on churned customers.
+- Apply hyperparameter tuning (GridSearchCV / RandomizedSearchCV) and handle class imbalance using techniques like SMOTE.
+- Deploy the best-performing model as an interactive web app using Streamlit or Flask for real-time churn prediction.
+
 ## Author
 
 Ashish Mishra
